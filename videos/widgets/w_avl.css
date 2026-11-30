@@ -1,0 +1,28 @@
+/* avl course widgets (w_avl.py): binary trees with heights, balance factors, roles; frame stacks; key rows */
+svg.av-tree{overflow:visible}
+.av-edge{stroke:#c9cdf0;stroke-width:3}
+.av-node circle{fill:var(--card);stroke:#c9cdf0;stroke-width:3}
+.av-key{font-family:"Segoe UI",sans-serif;font-size:27px;font-weight:600;fill:var(--ink);text-anchor:middle}
+.av-hl{fill:rgba(45,212,191,.22);stroke:var(--brand);stroke-width:6}
+.av-badring{fill:rgba(251,113,133,.18);stroke:var(--bad);stroke-width:6}
+.av-bf rect{stroke-width:2}
+.av-bf text{font-family:"Segoe UI",sans-serif;font-size:21px;font-weight:700;text-anchor:middle}
+.av-bf.ok rect{fill:#0f2f2c;stroke:var(--brand)}
+.av-bf.ok text{fill:var(--brand)}
+.av-bf.bad rect{fill:#3a1622;stroke:var(--bad)}
+.av-bf.bad text{fill:var(--bad)}
+.av-ht{font-family:"Segoe UI",sans-serif;font-size:21px;fill:var(--warn);text-anchor:end}
+.av-role{font-family:"Cambria Math",serif;font-style:italic;font-size:30px;font-weight:700;fill:var(--brand2);text-anchor:end}
+
+/* frames: several trees in one spot, one visible at a time */
+.av-frames{position:relative;flex:none}
+.av-fr{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;gap:6px}
+.av-cap{font-size:30px;color:var(--muted);direction:rtl;text-align:center;height:44px;line-height:44px;white-space:nowrap}
+
+/* a row of keys */
+.av-seq{display:flex;gap:10px;direction:ltr;flex:none}
+.av-sq{position:relative;min-width:1.9em;height:1.7em;padding:0 .2em;border:2px solid var(--line);border-radius:12px;display:flex;
+  align-items:center;justify-content:center;background:var(--card);box-sizing:border-box}
+.av-sq b{position:relative;font-weight:600;color:var(--ink)}
+.av-sqd{position:absolute;inset:0;border-radius:10px;background:rgba(255,255,255,.13)}
+.av-sqc{position:absolute;inset:-6px;border-radius:14px;border:5px solid var(--brand);box-shadow:0 0 18px rgba(45,212,191,.55)}

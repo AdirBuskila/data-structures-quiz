@@ -1,0 +1,40 @@
+/* heaps course widgets (w_heaps.py): the heap as a tree and as an array, one frame per step */
+.hp-frames{position:relative;width:100%}
+.hp-frame{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column;align-items:center;gap:18px}
+svg.hp-tree{overflow:visible}
+svg.hp-tree .e{stroke:#c9cdf0;stroke-width:2.6}
+svg.hp-tree .e.done{stroke-dasharray:6 7;opacity:.35}
+svg.hp-tree .e.swap{stroke:var(--brand);stroke-width:7}
+svg.hp-tree .e.cmp{stroke:var(--brand2);stroke-width:5}
+svg.hp-tree .e.bad{stroke:var(--bad);stroke-width:6}
+svg.hp-tree .n{fill:var(--card);stroke:#c9cdf0;stroke-width:3}
+svg.hp-tree .n.cmp{stroke:var(--brand2);stroke-width:6;fill:#1c3550}
+svg.hp-tree .n.swap{stroke:var(--brand);stroke-width:6;fill:#164a4a}
+svg.hp-tree .n.bad{stroke:var(--bad);stroke-width:6;fill:#4a2030}
+svg.hp-tree .n.new{stroke:var(--warn);stroke-width:6;fill:#4a3c18}
+svg.hp-tree .n.ok{stroke:var(--ok);stroke-width:6;fill:#17402f}
+svg.hp-tree .n.done{opacity:.35}
+svg.hp-tree .n.q{fill:#55597a}
+svg.hp-tree .v{font-family:"Segoe UI",sans-serif;fill:var(--ink);text-anchor:middle;font-weight:600}
+svg.hp-tree .ix{font-family:"Segoe UI",sans-serif;font-size:20px;fill:var(--muted)}
+.hp-arr{display:flex;gap:6px;direction:ltr;align-items:flex-start}
+.hp-cw{display:flex;flex-direction:column;align-items:center;gap:2px}
+.hp-cw>i{font-size:19px;color:var(--muted);font-style:normal;line-height:24px}
+.hp-c{position:relative;display:flex;align-items:center;justify-content:center;border:2px solid var(--line);
+  border-radius:10px;background:var(--card);font-weight:600;color:var(--ink);box-sizing:border-box}
+.hp-c.cmp{border:4px solid var(--brand2);background:#1c3550}
+.hp-c.swap{border:4px solid var(--brand);background:#164a4a}
+.hp-c.bad{border:4px solid var(--bad);background:#4a2030}
+.hp-c.new{border:4px solid var(--warn);background:#4a3c18}
+.hp-c.ok{border:4px solid var(--ok);background:#17402f}
+.hp-c.done{opacity:.4}
+.hp-cw:has(.done)>i{opacity:.4}
+.hp-c.q{background:#55597a}
+.hp-cut{width:4px;height:64px;margin:0 8px;border-radius:2px;background:var(--warn)}
+.hp-cap{font-size:30px;direction:rtl;text-align:center;color:var(--ink);min-height:42px}
+.hp-seq{display:flex;gap:10px;direction:ltr;justify-content:center;flex-wrap:wrap}
+.hp-chip{display:inline-flex;align-items:center;justify-content:center;min-width:58px;height:58px;padding:0 8px;
+  border-radius:10px;border:2px solid var(--line);background:var(--card);font-size:30px;font-weight:600;box-sizing:border-box}
+.hp-seq.out .hp-chip{border-color:var(--ok)}
+.hp-row{display:flex;gap:40px;align-items:flex-start;justify-content:center}
+.hp-lab{font-size:28px;color:var(--muted);direction:rtl;text-align:center}

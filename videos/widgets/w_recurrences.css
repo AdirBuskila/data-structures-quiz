@@ -18,3 +18,34 @@
 .rc-eq .p-b{background:rgba(56,189,248,.14)}
 .rc-eq .p-f{background:rgba(251,191,36,.12)}
 .rc-cap{font-size:28px;color:var(--muted);direction:rtl;text-align:center}
+
+/* lines revealed one by one (steps) */
+.rc-steps{display:flex;flex-direction:column;align-items:flex-start;direction:ltr}
+.rc-st{border-radius:12px;padding:2px 12px}
+.rc-st.p-a{background:rgba(45,212,191,.14)}
+.rc-st.p-b{background:rgba(56,189,248,.14)}
+.rc-st.p-f{background:rgba(251,191,36,.12)}
+
+/* recursion tree (tree): nodes are HTML boxes (TeX inside), edges an SVG per level, level sums on the right */
+.rc-tree{position:relative;direction:ltr}
+.rc-lv{position:absolute;left:0;top:0}
+.rc-edges{position:absolute;left:0;top:0;overflow:visible}
+.rc-edges line{stroke:#c9cdf0;stroke-width:2.4}
+.rc-nd{position:absolute;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;white-space:nowrap;
+  padding:0 10px;background:var(--card);border:2px solid #c9cdf0;border-radius:12px;box-sizing:border-box}
+.rc-nd.rc-dots{background:none;border:none}
+.rc-nd.hot{border-color:var(--warn)}
+.rc-row{position:absolute;display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.rc-sum{position:absolute;display:flex;align-items:center;white-space:nowrap;color:var(--warn);padding:0 12px;
+  border-radius:10px;background:rgba(251,191,36,.10)}
+
+/* table of cases (cases): row highlight / row dimmed */
+.rc-cases{border-collapse:separate;border-spacing:0;direction:rtl;background:var(--card2);border:1px solid var(--line);
+  border-radius:14px}
+.rc-cases td{position:relative;padding:12px 22px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.rc-cases tr:last-child td{border-bottom:none}
+.rc-cases td>span{position:relative}
+.rc-cases .rc-ch{font-weight:700;color:var(--brand)}
+.rc-rowhl{position:absolute;top:3px;bottom:3px;right:3px;width:calc(var(--rcw,1040px) - 6px);border-radius:10px;
+  background:rgba(45,212,191,.16);box-shadow:0 0 0 3px var(--brand) inset}
+.rc-rowx{position:absolute;top:0;bottom:0;right:0;width:var(--rcw,1040px);background:rgba(10,12,24,.6)}
