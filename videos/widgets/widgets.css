@@ -1,0 +1,4 @@
+/* data-structures video widgets shared by every course (appended to tools/video/video.css by vid.py).
+   Course widgets live in w_<course>.py/.css with their own class prefix (rc- recurrences, av- avl, hs- hashing, hp- heaps). */
+.bigmath{font-size:52px;direction:ltr;text-align:center}
+.stack{display:flex;flex-direction:column;align-items:center;gap:26px;width:100%}

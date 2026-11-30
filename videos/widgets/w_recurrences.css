@@ -1,0 +1,20 @@
+/* recurrences course widgets (w_recurrences.py) */
+
+/* code block: one row per line, a highlight behind a line, a short tag at its right end */
+.rc-code{font-family:Consolas,"Courier New",monospace;background:var(--card2);border:1px solid var(--line);border-radius:14px;
+  padding:14px 22px;line-height:1.45;text-align:left;white-space:pre;direction:ltr;min-width:620px}
+.rc-cl{position:relative;display:flex;align-items:center}
+.rc-cl>span{position:relative}
+.rc-clhl{position:absolute;left:-12px;right:-12px;top:0;bottom:0;border-radius:8px;background:rgba(45,212,191,.22)}
+.rc-clhl.warn{background:rgba(251,191,36,.22)}
+.rc-tag{position:relative;margin-left:auto;padding-left:28px;font-family:"Segoe UI",sans-serif;font-size:.85em;color:var(--brand);
+  white-space:nowrap}
+.rc-tag.warn{color:var(--warn)}
+
+/* a recurrence assembled piece by piece: T(n) = [a T(n/b)] [+ f(n)] */
+.rc-eq{display:flex;align-items:baseline;justify-content:center;gap:14px;font-size:50px;direction:ltr;min-height:76px}
+.rc-eq>span{border-radius:12px;padding:2px 10px}
+.rc-eq .p-a{background:rgba(45,212,191,.14)}
+.rc-eq .p-b{background:rgba(56,189,248,.14)}
+.rc-eq .p-f{background:rgba(251,191,36,.12)}
+.rc-cap{font-size:28px;color:var(--muted);direction:rtl;text-align:center}
