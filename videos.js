@@ -11,49 +11,57 @@ window.VIDEO_COURSE = {
      "id": "R01",
      "level": "C01",
      "title": "מקוד לנוסחת נסיגה",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "ecs7C1PsuLI"
     },
     {
      "id": "R02",
      "level": "C02",
      "title": "פיתוח הנוסחה (איטרציה)",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "g2oJ-y80y0Y"
     },
     {
      "id": "R03",
      "level": "C03",
      "title": "עץ הרקורסיה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "jh8pYtCeybk"
     },
     {
      "id": "R04",
      "level": "C04",
      "title": "משפט האב: שלושת המקרים",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "60rKLs5GX78"
     },
     {
      "id": "R05",
      "level": "C05",
      "title": "משפט האב: פרטים ומלכודות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "MuYjtT3a638"
     },
     {
      "id": "R06",
      "level": "C06",
      "title": "מתי משפט האב לא חל",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "Bpgxq24cerk"
     },
     {
      "id": "R07",
      "level": "C07",
      "title": "עצים לא מאוזנים",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "zdMR-AUWPQY"
     },
     {
      "id": "R08",
      "level": "C08",
      "title": "מבחן מסכם",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "bUT339Wksk4"
     }
    ]
   },
@@ -94,25 +102,29 @@ window.VIDEO_COURSE = {
      "id": "A05",
      "level": "C05",
      "title": "מחיקה מעץ AVL",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "ZbTTGd5bp5c"
     },
     {
      "id": "A06",
      "level": "C06",
      "title": "מספר צמתים מינימלי וגובה",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "Qbyxahm4SaU"
     },
     {
      "id": "A07",
      "level": "C07",
      "title": "מחיקה עם הרבה גלגולים, ו-preorder",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "2dvX4zGHpv0"
     },
     {
      "id": "A08",
      "level": "C08",
      "title": "מבחן גמר: עצי AVL",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "7jpc0VUIwyU"
     }
    ]
   },
@@ -125,49 +137,57 @@ window.VIDEO_COURSE = {
      "id": "H01",
      "level": "C01",
      "title": "פונקציית גיבוב, התנגשות ושרשור",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "bJPjObdtVuY"
     },
     {
      "id": "H02",
      "level": "C02",
      "title": "כתובת פתוחה וגיבוב לינארי: הכנסה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "Mv4cPwRFfDg"
     },
     {
      "id": "H03",
      "level": "C03",
      "title": "חיפוש ומחיקה עם סימון \"נמחק\"",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "Fo6FjXLijC0"
     },
     {
      "id": "H04",
      "level": "C04",
      "title": "גיבוב ריבועי: לאילו תאים הבדיקות מגיעות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "P3hUqOp_85M"
     },
     {
      "id": "H05",
      "level": "C05",
      "title": "גיבוב כפול ופונקציית צעד תקינה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "cJ8FKp5mXdE"
     },
     {
      "id": "H06",
      "level": "C06",
      "title": "האם הסדרה יכולה לבנות את הטבלה?",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "efLBgacEHjU"
     },
     {
      "id": "H07",
      "level": "C07",
      "title": "גיבוב קוקייה: שתי טבלאות וגירושים",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "3yGX_TtcoQU"
     },
     {
      "id": "H08",
      "level": "C08",
      "title": "מבחן גמר: טבלאות גיבוב",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "Se1EvDyQgPk"
     }
    ]
   },
@@ -180,55 +200,64 @@ window.VIDEO_COURSE = {
      "id": "P01",
      "level": "C01",
      "title": "ערימה במערך",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "pnJZqFzf_FE"
     },
     {
      "id": "P02",
      "level": "C02",
      "title": "הכנסה ו-heapify-up",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "CJSaw8lZXkw"
     },
     {
      "id": "P03",
      "level": "C03",
      "title": "הוצאת מינימום ו-heapify-down",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "sBbtwR_19qo"
     },
     {
      "id": "P04",
      "level": "C04",
      "title": "build-heap ב-O(n)",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "NJqf3D4fRHw"
     },
     {
      "id": "P05",
      "level": "C05",
      "title": "שינוי מפתח ומחיקה מאינדקס",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "IxA-pOOA_rc"
     },
     {
      "id": "P06",
      "level": "C06",
      "title": "Heapsort ויישומי תור עדיפויות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "unwwuvliy-I"
     },
     {
      "id": "P07",
      "level": "C07",
      "title": "ערימה d-ארית ועובדות מבנה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "uB3NIeWFpSM"
     },
     {
      "id": "P08",
      "level": "C08",
      "title": "מיזוג, חסמים תחתונים ותכנון",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "4AgZhr-PO9M"
     },
     {
      "id": "P09",
      "level": "C09",
      "title": "מבחן גמר",
-     "minutes": 3
+     "minutes": 3,
+     "youtube": "foir5QbiYgQ"
     }
    ]
   }
